@@ -1,0 +1,24 @@
+# Core
+numpy
+pandas
+matplotlib
+scikit-learn
+
+# Audio
+librosa
+torchaudio
+transparentmeta
+
+# Model training
+tensorflow
+torch
+torchvision
+
+# API
+fastapi
+uvicorn
+
+# Utilities
+tqdm
+jupyter
+
